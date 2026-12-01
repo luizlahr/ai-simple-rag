@@ -1,0 +1,31 @@
+{
+  "name": "RAG",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.25.1",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.25.1",
+  "type": "module",
+  "dependencies": {
+    "@langchain/core": "^1.5.1",
+    "@langchain/openai": "^1.8.5",
+    "@langchain/textsplitters": "^1.0.2",
+    "@libsql/client": "^0.18.0",
+    "@mendable/firecrawl-js": "^4.57.0",
+    "dotenv": "^18.0.10",
+    "langchain": "^1.6.8",
+    "openai": "^7.65.0"
+  }
+}
